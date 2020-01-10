@@ -1,0 +1,2 @@
+for test:
+First, you can select the repository’s owner, which is effectively the admin for the repository. This should already be set to yourself, so you can leave it as-is. Next, you’ll need to give your repository a descriptive and concise name. You may want to name it after the plugin, theme, or other project you’ll be working on. After that, you can enter a description for the project. Again, this should be descriptive, so that other developers and users can understand what it is you’re creating.
